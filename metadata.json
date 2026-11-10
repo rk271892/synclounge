@@ -1,0 +1,12 @@
+{
+  "name": "SyncLounge - Synchronized Watch Party & Real-Time Lounge",
+  "description": "Watch YouTube videos and local video files together in real-time with sub-200ms drift-free sync, WebRTC voice & face-cams, smart auto-ducking audio, and interactive lounge rooms.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
